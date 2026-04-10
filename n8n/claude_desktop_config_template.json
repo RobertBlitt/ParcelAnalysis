@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "n8n": {
+      "command": "C:/Users/rober/AppData/Roaming/nvm/v22.X.X/node.exe",
+      "args": [
+        "C:/Users/rober/n8n-mcp/dist/mcp/index.js"
+      ],
+      "env": {
+        "N8N_API_URL": "http://localhost:5678/api/v1",
+        "N8N_API_KEY": "YOUR_NEW_API_KEY_HERE"
+      }
+    }
+  }
+}
